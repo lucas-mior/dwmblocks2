@@ -502,6 +502,7 @@ parse_output(Block *block) {
         block->length = 0;
         return;
     }
+
     block->length = (int)(string - (block->output + 1));
 
     string = block->output + 1;
