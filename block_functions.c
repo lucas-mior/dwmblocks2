@@ -10,6 +10,7 @@
 static void
 block_clock(int button, Block *block) {
     static bool show_epoch = false;
+
     if (block) {
         time_t seconds_since_epoch;
         struct tm t;
